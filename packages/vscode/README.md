@@ -3,7 +3,6 @@
 <h1 align="center">The Leo Programming Language</h1>
 
 <p align="center">
-    <a href="https://app.circleci.com/pipelines/github/ProvableHQ/leo"><img src="https://circleci.com/gh/ProvableHQ/leo.svg?style=svg&circle-token=00960191919c40be0774e00ce8f7fa1fcaa20c00"></a>
     <a href="https://codecov.io/gh/AleoHQ/leo"><img src="https://codecov.io/gh/AleoHQ/leo/branch/testnet3/graph/badge.svg?token=S6MWO60SYL"/></a>
     <a href="https://discord.gg/5v2ynrw2ds"><img src="https://img.shields.io/discord/700454073459015690?logo=discord"/></a>
     <a href="https://github.com/ProvableHQ/leo/graphs/contributors"><img src="https://img.shields.io/badge/contributors-393-ee8449"/></a>
@@ -171,12 +170,12 @@ If the issue still persists, please [open an issue](https://github.com/ProvableH
 
 - [Getting Started](https://developer.aleo.org/guides/introduction/getting_started/)
 - [Leo Docs](https://docs.leo-lang.org/)
-- [Leo ABNF Grammar](https://github.com/ProvableHQ/grammars/blob/master/leo.abnf)
+- [Leo ABNF Grammar](https://raw.githubusercontent.com/ProvableHQ/grammars/master/leo.abnf)
 - [Homepage](https://www.leo-lang.org/)
 
 ## 🤝 Contributing
 
-Please see our guidelines in the [developer documentation](https://github.com/ProvableHQ/leo/blob/master/CONTRIBUTING.md)
+Please see our guidelines in the [developer documentation](https://raw.githubusercontent.com/aleo-labs-protocol/leo/refs/heads/master/CONTRIBUTING.md)
 
 ## ❤️ Contributors
 
@@ -184,4 +183,4 @@ View all Leo contributors [here](https://github.com/ProvableHQ/leo/graphs/contri
 
 ## 🛡️ License
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/ProvableHQ/leo/blob/master/LICENSE.md)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://raw.githubusercontent.com/aleo-labs-protocol/leo/refs/heads/master/LICENSE.md)
