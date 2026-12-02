@@ -1,7 +1,7 @@
 // Generated from Leo tree-sitter syntax data. Do not edit by hand.
 // Source repo: ProvableHQ/leo
-// Source ref: leo-lang-v4.4.1
-// Resolved commit: b781b2daa2d82f355d9970d71eb3a68b0364dec1
+// Source ref: leo-lang-v4.5.0
+// Resolved commit: 593acddc4d8bfff132e40de5c27e0bf17c67b424
 
 Prism.languages.leo = {
   "comment": [
